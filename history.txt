@@ -1,0 +1,50 @@
+cd Scripts
+ren script1.bat
+ren "script1.bat" "main.bat."
+dir
+cd ..
+del Backup
+s
+dir
+del Backup
+S
+dir
+del Backup
+sim
+dir
+del Backup
+S
+dir
+del "C:\Users\cai\ProjetoSoftware\Backup"
+sim
+dir
+del Recursos
+n
+del Backup
+S
+dir
+del Backup
+y
+s
+dir
+cd Backup
+rmdir
+del /S
+rmdir /s "C:\Users\cai\ProjetoSoftware\Backup"
+s
+cd ..
+rmdir Backup
+dir
+cd ..
+copy ProjetoSoftware
+cp "ProjetoSoftware"
+copy "ProjetoSoftware"
+n
+xcopy "C:\ProjetoSoftware"
+xcopy "ProjetoSoftware"
+xcopy /E ProjetoSoftware
+xcopy /E ProjetoSoftware ProjetoSoftware_backup
+history > historico.txt
+history> historico.txt
+history>historico.txt
+doskey /history > history.txt
